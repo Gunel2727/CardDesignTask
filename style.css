@@ -1,0 +1,90 @@
+/* Page background and layout */
+#page {
+    width: 100vw;
+    min-height: 100vh;
+    background: linear-gradient(90deg, rgba(84, 69, 252, 1) 38%, rgba(69, 252, 231, 1) 71%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+/* Cards container */
+.cards {
+    display: flex;
+    gap: 30px;        /* space between cards */
+    flex-wrap: wrap;  /* wrap to next line if screen too small */
+}
+
+/* Individual card */
+.card {
+    width: 420px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Card image */
+.header img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+/* Card body */
+.body {
+    padding: 15px 20px;
+}
+
+/* Badge (Technology) */
+.body .text {
+    background-color: cornflowerblue;
+    color: white;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Card title */
+.body h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+/* Paragraph / description */
+.paragraph {
+    padding: 0 20px 20px 20px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Footer with profile */
+.footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+}
+
+/* Profile picture */
+.footer .pp img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Date / time info */
+.footer .date {
+    margin-left: auto;
+    color: gray;
+    font-size: 14px;
+}
